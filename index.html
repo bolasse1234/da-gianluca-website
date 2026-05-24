@@ -30,7 +30,7 @@
         <span>Da Gianluca</span>
       </a>
       <nav class="desktop-nav" aria-label="Hauptnavigation">
-        <a href="#speisen">Speisen</a>
+        <a href="menu-full.pdf" target="_blank" rel="noreferrer">Speisekarte</a>
         <a href="#ambiente">Ambiente</a>
         <a href="#zeiten">Zeiten</a>
         <a href="#kontakt">Kontakt</a>
@@ -43,12 +43,18 @@
     </header>
 
     <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
-      <a href="#speisen">Speisen</a>
+      <a href="menu-full.pdf" target="_blank" rel="noreferrer">Speisekarte</a>
       <a href="#ambiente">Ambiente</a>
       <a href="#zeiten">Zeiten</a>
       <a href="#kontakt">Kontakt</a>
       <a href="tel:+491601466294">0160 1466294</a>
     </div>
+
+    <nav class="quick-bar" aria-label="Schnellzugriff">
+      <a href="tel:+491601466294">Anrufen</a>
+      <a href="menu-full.pdf" target="_blank" rel="noreferrer">Speisekarte</a>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=54.51591190,9.98670500" target="_blank" rel="noreferrer">Route</a>
+    </nav>
 
     <main id="start">
       <section class="hero" aria-label="Pizzeria-Bistro Da Gianluca">
@@ -106,39 +112,6 @@
         </div>
       </section>
 
-      <section class="menu-pdfs section-pad" id="speisen">
-        <div class="section-heading reveal">
-          <p class="eyebrow dark">Speisekarte</p>
-          <h2>Die aktuelle Karte als PDF.</h2>
-        </div>
-        <div class="menu-grid">
-          <article class="menu-card reveal">
-            <iframe title="Speisekarte Pizza" src="menu-pizza.pdf#toolbar=0&navpanes=0"></iframe>
-            <div>
-              <span>01</span>
-              <h3>Pizza</h3>
-              <a class="pdf-link" href="menu-pizza.pdf" target="_blank" rel="noreferrer">PDF öffnen</a>
-            </div>
-          </article>
-          <article class="menu-card reveal">
-            <iframe title="Speisekarte Antipasti, Salate und Dips" src="menu-antipasti-salate.pdf#toolbar=0&navpanes=0"></iframe>
-            <div>
-              <span>02</span>
-              <h3>Antipasti, Salate & Dips</h3>
-              <a class="pdf-link" href="menu-antipasti-salate.pdf" target="_blank" rel="noreferrer">PDF öffnen</a>
-            </div>
-          </article>
-          <article class="menu-card reveal">
-            <iframe title="Speisekarte Pasta, Carne, Pesce und Kinderkarte" src="menu-pasta-carne-pesce.pdf#toolbar=0&navpanes=0"></iframe>
-            <div>
-              <span>03</span>
-              <h3>Pasta, Carne, Pesce & Kinderkarte</h3>
-              <a class="pdf-link" href="menu-pasta-carne-pesce.pdf" target="_blank" rel="noreferrer">PDF öffnen</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
       <section class="atmosphere" id="ambiente">
         <div class="atmosphere-copy reveal">
           <p class="eyebrow">Ambiente</p>
@@ -147,7 +120,7 @@
             Das Bistro ist direkt und herzlich: ein Ort für Familien, Paare, Urlauber und alle, die in Waabs unkompliziert italienisch essen möchten.
           </p>
         </div>
-        <div class="gallery-strip" aria-label="Fotogalerie">
+        <div class="gallery-strip" aria-label="Fotogalerie" data-gallery-autoscroll>
           <img class="reveal" src="assets/photo-2.jpg" alt="Innenbereich der Pizzeria-Bistro Da Gianluca" loading="lazy" />
           <img class="reveal" src="assets/photo-3.jpg" alt="Tische im Bistro Da Gianluca" loading="lazy" />
           <img class="reveal" src="assets/photo-5.jpg" alt="Italienisches Gericht bei Da Gianluca" loading="lazy" />
