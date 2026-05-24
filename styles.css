@@ -127,7 +127,9 @@ a {
   min-height: 44px;
   padding: 0 18px;
   border-radius: 999px;
+  font: inherit;
   font-weight: 800;
+  cursor: pointer;
   transition: transform 180ms ease, background 180ms ease, color 180ms ease, border-color 180ms ease;
 }
 
