@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <title>Speisekarte Da Gianluca</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <style>
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Outfit", Arial, sans-serif;
+        color: #2c2c2c;
+        background: #f5f5f3;
+      }
+
+      .page {
+        position: relative;
+        width: 210mm;
+        height: 297mm;
+        padding: 15mm 13mm 13mm;
+        overflow: hidden;
+        page-break-after: always;
+        background:
+          radial-gradient(circle at 20% 10%, rgba(0, 0, 0, 0.08), transparent 13%),
+          radial-gradient(circle at 82% 36%, rgba(0, 0, 0, 0.07), transparent 14%),
+          radial-gradient(circle at 28% 74%, rgba(0, 0, 0, 0.06), transparent 14%),
+          linear-gradient(135deg, #ffffff, #f2f2f0);
+      }
+
+      .page::before {
+        content: "";
+        position: absolute;
+        inset: -40px;
+        opacity: 0.22;
+        background:
+          linear-gradient(115deg, transparent 0 34%, rgba(110, 110, 110, 0.18) 35%, transparent 42%),
+          linear-gradient(20deg, transparent 0 55%, rgba(130, 130, 130, 0.18) 56%, transparent 61%);
+        filter: blur(8px);
+      }
+
+      .page > * {
+        position: relative;
+        z-index: 1;
+      }
+
+      .heading {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        margin-bottom: 7mm;
+        color: #a51f20;
+        font-size: 25px;
+        font-weight: 800;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .heading::after {
+        content: "";
+        height: 1.4px;
+        flex: 1;
+        background: #a51f20;
+      }
+
+      .heading small {
+        margin-left: auto;
+        color: #6b6762;
+        font-size: 11px;
+        font-weight: 400;
+        letter-spacing: 0;
+        text-transform: none;
+      }
+
+      .section {
+        margin-top: 11mm;
+      }
+
+      .section:first-child {
+        margin-top: 0;
+      }
+
+      .items {
+        display: grid;
+        gap: 5.2mm;
+      }
+
+      .item {
+        display: grid;
+        grid-template-columns: 70mm 1fr 15mm;
+        gap: 4mm;
+        align-items: start;
+        font-size: 13.3px;
+        line-height: 1.12;
+      }
+
+      .item.compact {
+        gap: 2.2mm;
+      }
+
+      .name {
+        color: #1d1d1d;
+        font-weight: 800;
+        text-transform: uppercase;
+      }
+
+      .desc {
+        color: #4e4b47;
+        font-weight: 400;
+      }
+
+      .price {
+        color: #55504b;
+        text-align: right;
+        white-space: nowrap;
+      }
+
+      .note {
+        width: max-content;
+        max-width: 118mm;
+        margin: 7mm auto 0;
+        padding: 2.4mm 4.5mm;
+        border: 1px solid #8c8c8c;
+        border-radius: 4px;
+        color: #5f5b56;
+        background: rgba(255, 255, 255, 0.62);
+        box-shadow: 1px 2px 2px rgba(0, 0, 0, 0.18);
+        font-size: 12px;
+      }
+
+      .simple-list {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 2mm 8mm;
+        max-width: 178mm;
+        font-size: 13.5px;
+      }
+
+      .options {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 1.2mm 8mm;
+        margin-top: 1.6mm;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="page" id="pizza">
+      <div class="heading">Pizza <small>Alle Pizzen werden bei uns mit Tomatensauce und Mozzarella belegt.</small></div>
+      <div class="items">
+        <div class="item"><div class="name">1. Margherita</div><div class="desc">mit Tomatensoße, Mozzarella und Basilikum</div><div class="price">9,90</div></div>
+        <div class="item"><div class="name">2. Salami</div><div class="desc">mit italienischer Salami</div><div class="price">10,90</div></div>
+        <div class="item"><div class="name">3. Prosciutto</div><div class="desc">mit italienischem Schinken</div><div class="price">10,90</div></div>
+        <div class="item"><div class="name">4. Rusticale</div><div class="desc">mit frischen Champignons &amp; Schinken</div><div class="price">11,90</div></div>
+        <div class="item"><div class="name">5. Verdura</div><div class="desc">mit gegrilltem Gemüse der Saison</div><div class="price">13,90</div></div>
+        <div class="item"><div class="name">6. BBQ</div><div class="desc">mit Hähnchen, Paprika, Zwiebeln &amp; BBQ-Soße</div><div class="price">13,90</div></div>
+        <div class="item"><div class="name">7. Hawaii</div><div class="desc">mit Schinken &amp; Ananas</div><div class="price">12,90</div></div>
+        <div class="item"><div class="name">8. Maria</div><div class="desc">mit Broccoli, Hähnchen &amp; Sauce Hollandaise</div><div class="price">13,90</div></div>
+        <div class="item"><div class="name">9. Gianluca</div><div class="desc">mit Parmaschinken, Rucola, Parmesan, Kirschtomaten &amp; Olivenöl</div><div class="price">15,50</div></div>
+        <div class="item"><div class="name">10. Singola</div><div class="desc">mit Hackfleisch, frischen Zwiebeln &amp; Sauce Hollandaise</div><div class="price">13,50</div></div>
+        <div class="item"><div class="name">11. Pollo Piccante</div><div class="desc">mit Hähnchen, Chili &amp; Ananas</div><div class="price">13,90</div></div>
+        <div class="item"><div class="name">12. Quattro Stagioni</div><div class="desc">mit Schinken, Salami, frischen Champignons &amp; Thunfisch</div><div class="price">12,90</div></div>
+        <div class="item"><div class="name">13. Tonno</div><div class="desc">mit Thunfisch &amp; frischen Zwiebeln</div><div class="price">13,90</div></div>
+        <div class="item"><div class="name">14. Quattro Formaggi</div><div class="desc">mit Hirtenkäse, Gorgonzola, Mozzarella &amp; Parmesan</div><div class="price">13,90</div></div>
+        <div class="item"><div class="name">15. Calzone</div><div class="desc">Pizzatasche gefüllt mit Champignons, Salami &amp; Schinken</div><div class="price">13,50</div></div>
+        <div class="item"><div class="name">16. Diavolo</div><div class="desc">kalabrische, pikante Salami, Pilze, Zwiebeln, gegrillte Paprika, Jalapenos</div><div class="price">13,90</div></div>
+        <div class="item"><div class="name">17. Maradona</div><div class="desc">kalabrische, pikante Salami, Thunfisch, Zwiebeln, Chili</div><div class="price">14,90</div></div>
+        <div class="item"><div class="name">18. Sicilia</div><div class="desc">mit Sardellen, Artischocken, Champignons, Kapern, Oliven, Bruschetta-Tomaten &amp; Parmesan</div><div class="price">14,90</div></div>
+        <div class="item"><div class="name">19. Italia</div><div class="desc">Datteltomaten, gezupfter Mozzarella, Rucola, hausgemachtes Basilikum-Pesto</div><div class="price">14,90</div></div>
+        <div class="item"><div class="name">20. Pia</div><div class="desc">mit Spinat, Hirtenkäse, und Bruschettatomaten</div><div class="price">13,90</div></div>
+        <div class="item"><div class="name">21. Capricciosa</div><div class="desc">mit Schinken, Artischocken, Pilzen und Oliven</div><div class="price">14,90</div></div>
+        <div class="item"><div class="name">22. Mollarella</div><div class="desc">würzige Rinderwurst, Gorgonzola, rote Zwiebeln, und Parmesan</div><div class="price">15,50</div></div>
+      </div>
+      <div class="note">Für eine glutenfreie Pizza-Alternative sprechen Sie uns gerne an!</div>
+    </section>
+
+    <section class="page" id="antipasti">
+      <div class="heading">Antipasti &amp; Kleinigkeiten</div>
+      <div class="items">
+        <div class="item"><div class="name">60. Bruschetta al Forno</div><div class="desc">Ciabatta mit Tomaten, Knoblauch, Basilikum &amp; Mozzarella überbacken</div><div class="price">6,90</div></div>
+        <div class="item"><div class="name">61. Pizzabrot</div><div class="desc">rundes Steinofenbrot mit Knoblauchöl und Oregano</div><div class="price">4,90</div></div>
+        <div class="item"><div class="name">62. Focaccia</div><div class="desc">Pizzabrot überbacken mit Mozzarella, Kirschtomaten, Oliven &amp; Oregano</div><div class="price">8,90</div></div>
+        <div class="item"><div class="name">63. Portion Pommes</div><div class="desc"></div><div class="price">4,00</div></div>
+        <div class="item"><div class="name">64. Feta al Forno</div><div class="desc">gebackener Hirtenkäse mit Oliven, Paprika, Zwiebeln, getrockneten Tomaten und Brot</div><div class="price">9,90</div></div>
+        <div class="item"><div class="name">65. Avocado Crush</div><div class="desc">Sauerteigbrot mit Avocadocreme, Burrata, Cherrytomaten, geröstete Walnüsse, Side Salad</div><div class="price">13,90</div></div>
+        <div class="item"><div class="name">66. Trüffel-Pommes</div><div class="desc">knusprige Pommes mit Parmesan und hausgemachter Trüffel-Mayonnaise</div><div class="price">8,90</div></div>
+      </div>
+
+      <div class="section">
+        <div class="heading">Salate</div>
+        <div class="items">
+          <div class="item">
+            <div class="name">50. Insalata Nonna</div>
+            <div class="desc">großer gemischter Salat mit gegrilltem Gemüse &amp; Hirtenkäse<div class="options"><span>mit Thunfisch</span><span>+ 3,50</span><span>mit Hähnchen</span><span>+ 3,50</span><span>mit Parmaschinken</span><span>+ 3,50</span></div></div>
+            <div class="price">13,00</div>
+          </div>
+          <div class="item"><div class="name">51. Beilagensalat</div><div class="desc"></div><div class="price">4,90</div></div>
+          <div class="item">
+            <div class="name">52. Burrata</div>
+            <div class="desc">cremige Burrata aus Apulien auf frischem Rucola, süße Tomaten, Parmesan und Basilikum-Pesto<br />wahlweise mit Parmaschinken</div>
+            <div class="price">13,00<br />+3,50</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="heading">Dips</div>
+        <div class="simple-list">
+          <span>Knoblauch - Dip</span><span>2,50</span>
+          <span>Trüffel-Mayonnaise</span><span>3,50</span>
+          <span>Mayonnaise / Ketchup</span><span>0,50</span>
+          <span>Sauce Hollandaise</span><span>2,50</span>
+          <span>BBQ Sauce</span><span>2,50</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="pasta">
+      <div class="heading">Pasta</div>
+      <div class="items">
+        <div class="item"><div class="name">28. Gorgonzola e Noci</div><div class="desc">Penne mit Gorgonzola, Hähnchenstreifen, gerösteten Walnüssen und Grana Padano</div><div class="price">13,90</div></div>
+        <div class="item"><div class="name">29. Penne della Casa</div><div class="desc">mit Hähnchen, Basilikum und Mozzarella in Tomatensahnesoße</div><div class="price">12,90</div></div>
+        <div class="item"><div class="name">30. Spaghetti dello Chef</div><div class="desc">mit Garnelen, Zucchini, Datteltomaten, Knoblauch, Zitrone und Rucola</div><div class="price">14,90</div></div>
+        <div class="item"><div class="name">31. Spaghetti Carbonara</div><div class="desc">mit Speck, Ei, Parmesan und Pfeffer in Sahnesoße</div><div class="price">12,90</div></div>
+        <div class="item"><div class="name">32. Spaghetti del Pescatore</div><div class="desc">Spaghetti mit Meeresfrüchte, Garnelen, Muscheln und Bruschetta-Tomaten in einer Hummersoße</div><div class="price">16,50</div></div>
+        <div class="item"><div class="name">33. Tortellini al Pesto</div><div class="desc">mit Ricotta und Spinat gefüllte Tortellini in cremigem Basilikum-Pesto, Kirschtomaten und Parmesan</div><div class="price">13,50</div></div>
+        <div class="item"><div class="name">35. Lasagne al Forno</div><div class="desc">hausgemachte Lasagne mit Bechamel, Rindfleischragu und Grana Padano</div><div class="price">13,90</div></div>
+      </div>
+
+      <div class="section">
+        <div class="heading">Fleisch / Carne - Fisch / Pesce</div>
+        <div class="items">
+          <div class="item"><div class="name">80. Schnitzel „Wiener Art“</div><div class="desc">mit Pommes und Zitrone</div><div class="price">12,50</div></div>
+          <div class="item"><div class="name">82. Currywurst</div><div class="desc">mit Pommes</div><div class="price">9,00</div></div>
+          <div class="item"><div class="name">70. Calamari Fritti</div><div class="desc">frittierte Tintenfischringe mit Salat und hausgemachtem Knoblauch-Dip</div><div class="price">13,90</div></div>
+          <div class="item"><div class="name">71. Gamberoni Crunch</div><div class="desc">knusprige Garnelen im Tempura-Teig, kleinem Salat, Pommes und hausgemachter Trüffel-Mayonnaise</div><div class="price">14,90</div></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="heading">Kinderkarte / Carta per Bambini</div>
+        <div class="items">
+          <div class="item"><div class="name">90. Mini Penne Napoli</div><div class="desc">mit Tomatensoße</div><div class="price">6,90</div></div>
+          <div class="item"><div class="name">91. Mini Pizza</div><div class="desc">Margherita<br />Salami<br />Schinken<br />Champignons</div><div class="price">8,00<br />8,50<br />8,50<br />8,50</div></div>
+          <div class="item"><div class="name">92. Nuggets</div><div class="desc">mit Pommes</div><div class="price">7,90</div></div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
