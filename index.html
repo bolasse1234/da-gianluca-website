@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pizzeria-Bistro Da Gianluca | Waabs</title>
+    <meta
+      name="description"
+      content="Pizzeria-Bistro Da Gianluca in Waabs: italienische Pizza, Pasta, Tiramisu, Terrasse und Take-away in der Ostseestraße 27."
+    />
+    <meta property="og:title" content="Pizzeria-Bistro Da Gianluca | Waabs" />
+    <meta
+      property="og:description"
+      content="Italienisch essen in Waabs: Pizza, Pasta, Bistro-Atmosphäre, Terrasse und Take-away."
+    />
+    <meta property="og:image" content="assets/photo-1.jpg" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#start" aria-label="Da Gianluca Startseite">
+        <span class="brand-mark">DG</span>
+        <span>Da Gianluca</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Hauptnavigation">
+        <a href="#speisen">Speisen</a>
+        <a href="#ambiente">Ambiente</a>
+        <a href="#zeiten">Zeiten</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a class="nav-cta" href="tel:+491601466294">Anrufen</a>
+      <button class="menu-button" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+      <a href="#speisen">Speisen</a>
+      <a href="#ambiente">Ambiente</a>
+      <a href="#zeiten">Zeiten</a>
+      <a href="#kontakt">Kontakt</a>
+      <a href="tel:+491601466294">0160 1466294</a>
+    </div>
+
+    <main id="start">
+      <section class="hero" aria-label="Pizzeria-Bistro Da Gianluca">
+        <picture>
+          <source srcset="assets/photo-1.jpg" media="(min-width: 720px)" />
+          <img src="assets/photo-4.jpg" alt="Pizza aus der Pizzeria-Bistro Da Gianluca" />
+        </picture>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Pizzeria-Bistro in Waabs</p>
+          <h1>Pizzeria-Bistro Da Gianluca</h1>
+          <p class="hero-copy">
+            Italienische Küche, knusprige Pizza und entspannte Bistro-Abende nur wenige Minuten von der Ostsee.
+          </p>
+          <div class="hero-actions" aria-label="Schnellaktionen">
+            <a class="button primary" href="tel:+491601466294">Jetzt anrufen</a>
+            <a class="button secondary" href="https://www.google.com/maps/dir/?api=1&destination=54.51591190,9.98670500" target="_blank" rel="noreferrer">Route planen</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Kurzinfo">
+          <span>Google Bewertung</span>
+          <strong>4,7</strong>
+          <small>Pizza, Pasta, Terrasse, Take-away</small>
+        </aside>
+      </section>
+
+      <section class="intro section-pad">
+        <div class="intro-text reveal">
+          <p class="eyebrow dark">Ostseestraße 27, 24369 Waabs</p>
+          <h2>Ein kleines Bistro mit italienischem Herz.</h2>
+        </div>
+        <div class="intro-copy reveal">
+          <p>
+            Ob schnelles Mitnehmen, Abendessen mit Freunden oder ein Platz auf der Terrasse: Da Gianluca verbindet unkomplizierten Service mit Pizza, Pasta, Burrata und süßen Klassikern wie Tiramisu.
+          </p>
+        </div>
+      </section>
+
+      <section class="marquee" aria-hidden="true">
+        <div>
+          <span>Pizza</span>
+          <span>Pasta</span>
+          <span>Burrata</span>
+          <span>Tiramisu</span>
+          <span>Terrasse</span>
+          <span>Take-away</span>
+        </div>
+        <div>
+          <span>Pizza</span>
+          <span>Pasta</span>
+          <span>Burrata</span>
+          <span>Tiramisu</span>
+          <span>Terrasse</span>
+          <span>Take-away</span>
+        </div>
+      </section>
+
+      <section class="food-grid section-pad" id="speisen">
+        <div class="section-heading reveal">
+          <p class="eyebrow dark">Aus der Küche</p>
+          <h2>Gerichte, die nach Urlaub schmecken.</h2>
+        </div>
+        <div class="food-layout">
+          <article class="feature-dish reveal">
+            <img src="assets/photo-8.jpg" alt="Frisches Gericht bei Da Gianluca" loading="lazy" />
+            <div>
+              <span>Empfohlen</span>
+              <h3>Pizza, Pasta und wechselnde Bistro-Klassiker</h3>
+              <p>Knusprige Böden, aromatische Tomatensauce, cremige Burrata und hausgemachte Dessert-Momente.</p>
+            </div>
+          </article>
+          <div class="dish-list reveal">
+            <div>
+              <span>01</span>
+              <h3>Pizza</h3>
+              <p>Frisch belegt, heiss serviert, auch zum Mitnehmen.</p>
+            </div>
+            <div>
+              <span>02</span>
+              <h3>Pasta</h3>
+              <p>Italienische Klassiker für Mittag und Abend.</p>
+            </div>
+            <div>
+              <span>03</span>
+              <h3>Dessert</h3>
+              <p>Tiramisu und süße Abschlüsse nach dem Essen.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="atmosphere" id="ambiente">
+        <div class="atmosphere-copy reveal">
+          <p class="eyebrow">Ambiente</p>
+          <h2>Innen gemuetlich, draussen entspannt.</h2>
+          <p>
+            Das Bistro ist direkt und herzlich: ein Ort für Familien, Paare, Urlauber und alle, die in Waabs unkompliziert italienisch essen möchten.
+          </p>
+        </div>
+        <div class="gallery-strip" aria-label="Fotogalerie">
+          <img class="reveal" src="assets/photo-2.jpg" alt="Innenbereich der Pizzeria-Bistro Da Gianluca" loading="lazy" />
+          <img class="reveal" src="assets/photo-3.jpg" alt="Tische im Bistro Da Gianluca" loading="lazy" />
+          <img class="reveal" src="assets/photo-5.jpg" alt="Italienisches Gericht bei Da Gianluca" loading="lazy" />
+          <img class="reveal" src="assets/photo-6.jpg" alt="Speise aus der Küche von Da Gianluca" loading="lazy" />
+          <img class="reveal" src="assets/photo-7.jpg" alt="Aussenansicht der Pizzeria-Bistro Da Gianluca" loading="lazy" />
+        </div>
+      </section>
+
+      <section class="details section-pad" id="zeiten">
+        <div class="hours reveal">
+          <p class="eyebrow dark">Öffnungszeiten</p>
+          <h2>Heute schon Appetit?</h2>
+          <dl>
+            <div><dt>Montag</dt><dd>16:30 - 20:30</dd></div>
+            <div><dt>Dienstag</dt><dd>Ruhetag</dd></div>
+            <div><dt>Mittwoch</dt><dd>16:30 - 20:30</dd></div>
+            <div><dt>Donnerstag</dt><dd>12:00 - 20:30</dd></div>
+            <div><dt>Freitag</dt><dd>16:30 - 20:30</dd></div>
+            <div><dt>Samstag</dt><dd>12:00 - 20:30</dd></div>
+            <div><dt>Sonntag</dt><dd>12:00 - 20:30</dd></div>
+          </dl>
+          <p class="note">Zeiten können sich saisonal ändern. Für Reservierung oder Abholung kurz anrufen.</p>
+        </div>
+        <div class="visit reveal">
+          <img src="assets/photo-4.jpg" alt="Pizza bei Da Gianluca" loading="lazy" />
+          <div class="visit-content">
+            <span>Take-away & Terrasse</span>
+            <h3>Vorbestellen, abholen oder vor Ort bleiben.</h3>
+            <p>Besonders praktisch für Gäste in Waabs, Familienausflüge und den schnellen Hunger nach dem Strand.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="kontakt">
+        <div class="contact-inner reveal">
+          <p class="eyebrow">Kontakt</p>
+          <h2>Bis gleich in Waabs.</h2>
+          <div class="contact-actions">
+            <a class="button primary" href="tel:+491601466294">0160 1466294</a>
+            <a class="button secondary" href="https://www.google.com/maps/dir/?api=1&destination=54.51591190,9.98670500" target="_blank" rel="noreferrer">Ostseestraße 27</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Pizzeria-Bistro Da Gianluca</span>
+      <span>Ostseestraße 27, 24369 Waabs</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
